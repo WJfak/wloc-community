@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用支持与排障分层
+    url: https://github.com/WJfak/wloc-community/blob/main/SUPPORT.md
+    about: 提交 Issue 前先确认问题属于模块、外部解析服务、坐标保存还是系统定位。
+  - name: 安全问题私密报告
+    url: https://github.com/WJfak/wloc-community/security/advisories/new
+    about: 不要公开提交利用细节、真实坐标、Token 或证书信息。
