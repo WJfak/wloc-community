@@ -1,6 +1,6 @@
 # 来源、署名与许可证说明
 
-本分支基于 Yu9191/wloc 的公开恢复版本。原作者 Yu9191 及原有贡献者的署名、提交历史和 LICENSE 保留。社区维护者的修改记录在 CHANGELOG 和 Git 历史中，不代表原作者认可或背书。
+本分支基于 Yu9191/wloc 的公开恢复版本，并 fork 自 xepes0/wloc 的社区维护版。原作者 Yu9191、上游维护者 xepes0 及原有贡献者的署名、提交历史和 LICENSE 保留。WJfak 对本 fork 的修改记录在 CHANGELOG 和 Git 历史中，不代表原作者或上游维护者认可或背书；上游公共选点/解析服务也不由 WJfak 运营。
 
 原仓库 README 在恢复基线 `529fcd841952571e79f40faf2d3e0ef90a7bdfa6` 的许可证段落写道：
 

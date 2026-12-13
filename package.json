@@ -1,8 +1,30 @@
 {
   "name": "wloc-community",
+  "version": "0.1.0",
+  "description": "Community-maintained WLOC fork for authorized Apple network-location testing across Surge, Quantumult X, Loon, Stash, and Shadowrocket.",
   "private": true,
   "type": "module",
   "license": "AGPL-3.0",
+  "homepage": "https://github.com/WJfak/wloc-community#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WJfak/wloc-community.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WJfak/wloc-community/issues"
+  },
+  "keywords": [
+    "wloc",
+    "ios",
+    "apple-network-location",
+    "mitm",
+    "surge",
+    "quantumult-x",
+    "loon",
+    "stash",
+    "shadowrocket",
+    "cloudflare-workers"
+  ],
   "engines": {
     "node": ">=22"
   },
