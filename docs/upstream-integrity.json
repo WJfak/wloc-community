@@ -1,8 +1,21 @@
 {
   "upstreamCommit": "529fcd841952571e79f40faf2d3e0ef90a7bdfa6",
-  "files": {
+  "upstreamFiles": {
     "dist/wloc.js": "a1b361e60f0b434585260fb59c65d1ddbe3bff89ace3639f592e7d8af432b3c1",
     "dist/wloc-settings.js": "cbff047a7f42055615ee19e208ddfc2ec66833e6f2b75555eac84f1c299a66cf",
     "LICENSE": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
-  }
+  },
+  "files": {
+    "dist/wloc.js": "bade8d680b7c48d3698eefb6c525b21677b7828831c712f8f48badf998090921",
+    "dist/wloc-settings.js": "1e11fee129059a53fdb0914efb7d1f286238aac05273763063f3f1d6f93953ec",
+    "LICENSE": "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef"
+  },
+  "maintainedPatches": [
+    {
+      "date": "2026-12-13",
+      "maintainer": "WJfak",
+      "summary": "Validate coordinates strictly; preserve zero; reject missing, malformed, duplicate, and out-of-range settings input.",
+      "tests": "worker/test/dist-coordinate-validation.test.js"
+    }
+  ]
 }
