@@ -6,11 +6,13 @@
 
 ```json
 {
-  "repository": "你的GitHub用户名/仓库名",
+  "repository": "WJfak/wloc-community",
   "branch": "main",
-  "siteUrl": ""
+  "siteUrl": "https://wloc.xepesw.workers.dev/"
 }
 ```
+
+本仓库当前配置中的 `siteUrl` 指向 xepes0 维护的外部公共服务，仅用于兼容现有快捷指令和选点入口；它不是 WJfak 运营的实例。自行部署后应改成自己的 HTTPS 根地址，或留空以避免把外部服务写成默认入口。
 
 `repository` 和 `branch` 使用实际发布位置；仓库须公开，客户端才能匿名下载 raw 脚本。`siteUrl` 可留空，已有自己的站点时填写 HTTPS 根地址。运行 `npm run configure` 生成模块和源码链接，再运行 `npm run check:release`。不要直接编辑生成的模块；改 `templates/modules/`。
 
