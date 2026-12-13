@@ -1,23 +1,50 @@
 name: Validate
+
 on:
   push:
   pull_request:
+  workflow_dispatch:
+
 permissions:
   contents: read
+
+concurrency:
+  group: validate-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   validate:
+    name: Node ${{ matrix.node-version }}
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: [22, 24]
     env:
       WRANGLER_SEND_METRICS: 'false'
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version-file: .nvmrc
+          node-version: ${{ matrix.node-version }}
           cache: npm
           cache-dependency-path: worker/package-lock.json
-      - run: npm --prefix worker ci
-      - run: npm run check
-      - run: npm test
-      - run: npm run build:check
-      - run: npm run pages:build
+
+      - name: Install locked Worker dependencies
+        run: npm --prefix worker ci
+
+      - name: Validate repository configuration and documentation
+        run: npm run check
+
+      - name: Run tests
+        run: npm test
+
+      - name: Validate Cloudflare Worker build
+        run: npm run build:check
+
+      - name: Validate Cloudflare Pages build
+        run: npm run pages:build
